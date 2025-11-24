@@ -401,7 +401,7 @@ Las contribuciones son bienvenidas. Si tienes ideas para mejorar el proyecto, si
 
 ---
 
-**Última actualización:** Noviembre 2024
+**Última actualización:** Julio 2025
 
 > [!TIP]
 > **¿Primera vez usando Arduino?** Comienza con el ejemplo "Blink" del Arduino IDE para familiarizarte con la plataforma antes de implementar este proyecto.

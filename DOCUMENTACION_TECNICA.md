@@ -608,4 +608,4 @@ Raw: 348 | %: 67 | Bomba: OFF
 ---
 
 **Documentación Técnica v1.0**  
-*Última actualización: Noviembre 2024*
+*Última actualización: Julio 2025*
